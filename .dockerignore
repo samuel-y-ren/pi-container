@@ -1,0 +1,4 @@
+secrets.env
+scripts/
+!scripts/patch-packages.sh
+*.md

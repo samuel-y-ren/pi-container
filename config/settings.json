@@ -1,0 +1,23 @@
+{
+  "lastChangelogVersion": "0.84.1",
+  "theme": "dark",
+  "packages": [
+    "npm:pi-claude-bridge",
+    "npm:pi-web-access",
+    "npm:pi-effort",
+    "npm:pi-subagents@0.49.0",
+    "npm:pi-permissions"
+  ],
+  "defaultProvider": "openrouter",
+  "defaultModel": "deepseek/deepseek-v4-pro-0813",
+  "defaultThinkingLevel": "high",
+  "retry": {
+    "enabled": true,
+    "maxRetries": 8,
+    "baseDelayMs": 1000,
+    "provider": {
+      "maxRetries": 10,
+      "maxRetryDelayMs": 120000
+    }
+  }
+}
